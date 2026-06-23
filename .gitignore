@@ -1,0 +1,21 @@
+# auto-api-research runtime artifacts (ignored everywhere EXCEPT the template)
+results.tsv
+!skills/auto-api-research/templates/results.tsv
+run.log
+*.log
+
+# Node / Bun
+node_modules/
+dist/
+build/
+bun.lockb
+.bun/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env.*.local
